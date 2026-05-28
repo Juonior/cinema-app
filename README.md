@@ -60,12 +60,11 @@
 
 <table>
   <tr>
+    <td align="center"><img src="https://i.postimg.cc/37kdxzKP/image.png" width="230"/><br/><sub><b>Мои билеты</b></sub></td>
     <td align="center"><img src="https://i.postimg.cc/Mp6zwnDf/image.png" width="230"/><br/><sub><b>Билет — детально, ч.1</b></sub></td>
     <td align="center"><img src="https://i.postimg.cc/kgJ7C2ch/image.png" width="230"/><br/><sub><b>Билет — детально, ч.2</b></sub></td>
   </tr>
 </table>
-
-Скриншот вкладки **«Мои билеты»**: https://postimg.cc/s1wdxJcQ
 
 ### Администрирование
 
