@@ -1,0 +1,47 @@
+# Built application files / outputs
+*.apk
+*.aar
+*.ap_
+*.aab
+
+# Files for the ART/Dalvik VM
+*.dex
+
+# Java/Kotlin compiled
+*.class
+
+# Generated files
+bin/
+gen/
+out/
+**/build/
+/build
+/captures
+
+# Gradle
+.gradle/
+.gradletasknamecache
+
+# Local configuration (SDK path, etc.) — machine-specific, never commit
+local.properties
+/local.properties
+
+# Native
+.externalNativeBuild
+.cxx
+
+# Android Studio / IntelliJ
+*.iml
+.idea/
+.DS_Store
+
+# Claude Code local config
+.claude/
+
+# Keystores & signing — never commit secrets
+*.jks
+*.keystore
+keystore.properties
+
+# Logs
+*.log
